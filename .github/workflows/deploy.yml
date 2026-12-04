@@ -49,7 +49,7 @@ permissions:
 
 env:
   # TODO: 替换为你的内容仓。
-  CONTENT_REPOSITORY: XiryaNeko/Shirone-Xirya-Content
+  CONTENT_REPOSITORY: SaknyaXirya/Shirone-Xirya-Content
   CONTENT_WORKING_COPY: .content-src
 
 jobs:
